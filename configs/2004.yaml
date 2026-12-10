@@ -1,27 +1,28 @@
 # Equation used when answering no to the six-figure prompt.
-EVOLUTION_EQUATION: 8
-CLIP_LINKS : True
+EVOLUTION_EQUATION: 5
+CLIP_LINKS : False
+EPSILON_SCHEDULE: [1.0,0.3,0.1,0.03,0.01]
 
 
 
 
 # Initial food web (same seed and random draw order as the original script).
 seed: 7
-N: 100
+N: 20
 connection: 0.15
-n_autotrophs: 20
+n_autotrophs: 4
 
 # Population and link dynamics.
 b: 0.1
 c: 0.01
 epsilon: 0.1
-gamma: 0.5
+gamma: 1.0
 H: 10.0
 EXTINCTION_THRESHOLD: 1.0e-6
 
 # SciPy solver settings. .inf is YAML's representation of infinity.
-T_END: 1000.0
-METHOD: DOP853
+T_END: 10000.0
+METHOD: LSODA
 RTOL: 1.0e-6
 ATOL: 1.0e-9
 MAX_STEP: .inf

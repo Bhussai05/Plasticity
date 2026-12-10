@@ -209,7 +209,7 @@ def plot_results(
     if len(edges) > 0:
 
         if plotted_links_positive:
-            axes[1].set_yscale("log")
+            axes[1].set_yscale("symlog")
         else:
             axes[1].set_yscale("symlog", linthresh=ATOL)
 
