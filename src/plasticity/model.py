@@ -46,6 +46,10 @@ def initialize_web(seed, N, connection, n_autotrophs,b):
         1.0 - 2.0 * rng.random(np.count_nonzero(autotroph))
     )
 
+    ENVIROMENT = False
+    if not ENVIROMENT:
+        env_strengths[:] = 0
+
     return autotroph, edges, y_0, env_strengths
 
 
